@@ -37,7 +37,7 @@ Order flow data is detailed and fast. These indicators turn it into clear visual
 - Designing settings that are easy to adjust
 
 ## Screenshots
-_Add your chart screenshots here._
+<img width="1092" height="757" alt="image" src="https://github.com/user-attachments/assets/fe039395-defe-4b53-b3c6-55dfcef8408b" />
 
 ## Author
 **Shehan L. Bamunusingha**
