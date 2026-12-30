@@ -10,8 +10,8 @@ Order flow data is detailed and fast. These indicators turn it into clear visual
 
 | Indicator | Name in ATAS X | Purpose |
 |---|---|---|
-| HVN Profile | HVN - Custom | Shows where volume is concentrated |
-| Heavy Absorption | Heavy Absorption - Custom | Highlights unusually large trades |
+| HVN Profile | HVN - shehan | Shows where volume is concentrated |
+| Heavy Absorption | Heavy Absorption - shehan | Highlights unusually large trades |
 
 ## HVN Profile
 - Volume profile drawn directly on the chart
